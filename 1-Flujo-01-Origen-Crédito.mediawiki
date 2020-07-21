@@ -1,0 +1,85 @@
+1 Flujo 01 Origen Credito 
+Yuhu envia solicitud crédito a Netsuite 
+Si es una renovación de crédito se agrega _custbody_drt_nc_folio_sustitucion_ para ir a la salesorder a actualizar las líneas de amortización con 0 y el id del nuevo crédito.
+
+
+ {
+    "recordType": "salesorder",
+    "custbody_drt_nc_folio_sustitucion": "",
+    "custbody_drt_nc_identificador_folio": "",
+    "custbody_drt_nc_identificador_uuid": "b5d522f4-55f4-4d04-854e-13452de8cdee",
+    "custentity_drt_nc_curp": "OILF920115HCHRJB1",
+    "location": "1",
+    "class": "id_clase" "total": "24000.00",
+    "trandate": "YYYY-MM-DD",
+    "custbody_drt_nc_tipo_descuento": "diccionario_tipo_descuento",
+    "custbody_drt_nc_tipo_pago": "diccionario_tipo_pago",
+    "empresa": {
+        "companyname": "Fagro sa de cv",
+        "custentity_drt_nc_uuid_yuhu": "identidficador",
+        "isperson": false,
+        "email": "fau.ortiz.9@gmail.com",
+        "custentity_mx_rfc": "OILF920115V1v",
+        "addressbook": {
+            "custrecord_streetname": "calle",
+            "custrecord_streetnum": "numero_exterior",
+            "custrecord_unit": "numero_interior",
+            "custrecord_colonia": "colonia",
+            "zip": "codigo_postal",
+            "state": "estado",
+            "custrecord_village": "municipio",
+            "city": "municipio",
+            "country": "MX",
+            "addressee": "destinatario"
+        }
+    },
+    "dispersion": [{
+        "banco": "",
+        "monto": "",
+        "identificador": "",
+    }],
+    "customer": {
+        "uuid_yuhu": "identidtficador",
+        custentity_drt_nc_uuid_yuhu "curp_cliente": "OILF920115HCHRJB1",
+        custentity_drt_nc_curp "firstname": "Fabian",
+        "lastname": "Ortiz Lujan",
+        "companyname": "Fagro sa de cv",
+        "isperson": true,
+        "email": "fau.ortiz.9@gmail.com",
+        "custentity_mx_rfc": "OILF920115V1v",
+        "addressbook": {
+            "custrecord_streetname": "calle",
+            "custrecord_streetnum": "numero_exterior",
+            "custrecord_unit": "numero_interior",
+            "custrecord_colonia": "colonia",
+            "zip": "codigo_postal",
+            "state": "estado",
+            "custrecord_village": "municipio",
+            "city": "municipio",
+            "country": "MX",
+            "addressee": "destinatario"
+        }
+    },
+    "item": [{
+        "num_amortizacion": 1,
+        "fecha": "2019-09-15",
+        "capital": 885.71,
+        "interes": 249.23,
+        "iva": 34.38,
+        "total": 1134.94
+    }, {
+        "num_amortizacion": 2,
+        "fecha": "2019-09-22",
+        "capital": 894.91,
+        "interes": 240.03,
+        "iva": 33.11,
+        "total": 1134.94
+    }, {
+        "num_amortizacion": 3,
+        "fecha": "2019-09-29",
+        "capital": 904.2,
+        "interes": 230.74,
+        "iva": 31.83,
+        "total": 1134.94
+    }]
+ }
